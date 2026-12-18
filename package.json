@@ -1,9 +1,9 @@
 {
-	"name": "cherry_protfolio",
+	"name": "cherry_portfolio",
 	"private": true,
 	"version": "0.0.0",
 	"type": "module",
-	"homepage": "https://hihicherry.github.io/cherry_protfolio",
+	"homepage": "https://hihicherry.github.io/cherry_portfolio",
 	"scripts": {
 		"dev": "vite",
 		"build": "vite build && cp dist/index.html dist/404.html",

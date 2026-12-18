@@ -2,7 +2,7 @@
 
 個人作品集網站：復古像素風介面，展示自我介紹、精選專案與聯絡表單。
 
-**線上預覽：** [https://hihicherry.github.io/cherry_protfolio](https://hihicherry.github.io/cherry_protfolio)
+**線上預覽：** [https://hihicherry.github.io/cherry_portfolio](https://hihicherry.github.io/cherry_portfolio)
 
 ## 功能
 
@@ -71,7 +71,7 @@ npm run typecheck # TypeScript 型別檢查（漸進：allowJs）
 
 ## 部署說明
 
-- Vite `base` 設為 `/cherry_protfolio/`（對應 repo 名稱）
+- Vite `base` 設為 `/cherry_portfolio/`（對應 repo 名稱）
 - `build` 會執行 `cp dist/index.html dist/404.html`，讓 GitHub Pages 深連結可回到 SPA
 - 推送至 `main`（或於 Actions 手動觸發）會執行 `.github/workflows/deploy.yml` 自動建置並部署
 - Repo 設定：Settings → Pages → Build and deployment → Source 選 **GitHub Actions**
